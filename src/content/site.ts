@@ -12,11 +12,12 @@ export const site = {
       "Integrated construction and interiors — civil, electrical, plumbing, fabrication, painting and finishing — coordinated as one.",
   },
   contact: {
-    phoneLabel: "[Add phone number]",
-    phone: "" as string,
-    emailLabel: "[Add email address]",
-    email: "" as string,
-    whatsapp: "" as string,
+    personName: "Roopendra V",
+    phoneLabel: "+91 74115 72252",
+    phone: "+917411572252",
+    emailLabel: "vroopendra@gmail.com",
+    email: "vroopendra@gmail.com",
+    whatsapp: "+917411572252",
     whatsappLabel: "WhatsApp enquiry",
     addressLine: "Bengaluru, Karnataka, India",
     /**

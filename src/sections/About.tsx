@@ -1,6 +1,6 @@
 import { ImageSlot } from "../components/ImageSlot";
 import { SectionKicker } from "../components/FrameMarks";
-import { images } from "../content/site";
+import { images, site } from "../content/site";
 
 export function About() {
   return (
@@ -12,10 +12,10 @@ export function About() {
             NRV Enterprises, Bengaluru.
           </h2>
           <p className="mt-8 text-lg leading-relaxed text-ink/80">
-            NRV Enterprises is a proprietorship based in Bengaluru, Karnataka. The practice undertakes integrated construction and interior solutions for educational, healthcare, hospitality, commercial and residential spaces.
+            NRV Enterprises is a proprietorship based in Bengaluru, Karnataka, led by {site.contact.personName}. The practice undertakes integrated construction and interior solutions for educational, healthcare, hospitality, commercial and residential spaces.
           </p>
           <p className="mt-5 leading-relaxed text-ink/75">
-            The individual behind the business has worked in the industry since 2015. NRV Enterprises itself is a recent establishment — this site is the public face of that practice, not a reconstructed company history.
+            {site.contact.personName} has worked in the industry since 2015. NRV Enterprises itself is a recent establishment — this site is the public face of that practice, not a reconstructed company history.
           </p>
         </div>
 
@@ -24,7 +24,7 @@ export function About() {
             src={images.leadership.src}
             alt={images.leadership.alt}
             slot={images.leadership.slot}
-            label="Leadership"
+            label={site.contact.personName}
             tone="dark"
             aspect="aspect-[3/4]"
             className="sm:mt-12"

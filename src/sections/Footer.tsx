@@ -37,9 +37,18 @@ export function Footer() {
         </div>
         <div className="lg:col-span-2">
           <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-bone/40">Studio</p>
-          <p className="mt-4">{site.contact.addressLine}</p>
-          <p className="mt-2 text-bone/50">{site.contact.phoneLabel}</p>
-          <p className="text-bone/50">{site.contact.emailLabel}</p>
+          <p className="mt-4">{site.contact.personName}</p>
+          <p className="mt-1 text-bone/70">{site.contact.addressLine}</p>
+          <p className="mt-2">
+            <a href={`tel:${site.contact.phone}`} className="text-bone/70 hover:text-terracotta">
+              {site.contact.phoneLabel}
+            </a>
+          </p>
+          <p>
+            <a href={`mailto:${site.contact.email}`} className="text-bone/70 hover:text-terracotta">
+              {site.contact.emailLabel}
+            </a>
+          </p>
         </div>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-4 border-t border-bone/10 px-5 py-6 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/40 md:px-10">

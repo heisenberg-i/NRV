@@ -80,7 +80,7 @@ export function Contact() {
             Tell us about the space.
           </h2>
           <p className="mt-6 max-w-sm text-bone/70">
-            Schools, clinics, restaurants, homes and commercial floors — start with a brief. Contact details below are placeholders until you replace them in the site configuration.
+            Schools, clinics, restaurants, homes and commercial floors — start with a brief. Reach {site.contact.personName} directly, or send a project enquiry.
           </p>
 
           <dl className="mt-12 space-y-6 font-mono text-[12px] uppercase tracking-[0.18em]">
@@ -89,19 +89,35 @@ export function Contact() {
               <dd className="mt-1 text-base tracking-normal normal-case">{site.brand.name}</dd>
             </div>
             <div>
+              <dt className="text-bone/40">Contact</dt>
+              <dd className="mt-1 text-base tracking-normal normal-case">{site.contact.personName}</dd>
+            </div>
+            <div>
               <dt className="text-bone/40">Location</dt>
               <dd className="mt-1">{site.contact.addressLine}</dd>
             </div>
             <div>
               <dt className="text-bone/40">Phone</dt>
-              <dd className="mt-1">
-                {phoneHref ? <a href={phoneHref}>{site.contact.phone}</a> : site.contact.phoneLabel}
+              <dd className="mt-1 normal-case tracking-normal">
+                {phoneHref ? (
+                  <a href={phoneHref} className="hover:text-terracotta">
+                    {site.contact.phoneLabel}
+                  </a>
+                ) : (
+                  site.contact.phoneLabel
+                )}
               </dd>
             </div>
             <div>
               <dt className="text-bone/40">Email</dt>
-              <dd className="mt-1">
-                {mailHref ? <a href={mailHref}>{site.contact.email}</a> : site.contact.emailLabel}
+              <dd className="mt-1 normal-case tracking-normal">
+                {mailHref ? (
+                  <a href={mailHref} className="hover:text-terracotta">
+                    {site.contact.emailLabel}
+                  </a>
+                ) : (
+                  site.contact.emailLabel
+                )}
               </dd>
             </div>
           </dl>
