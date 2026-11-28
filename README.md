@@ -44,3 +44,4 @@ All public content lives in `src/content/site.ts`.
 - New projects: append an object to `projects` and add a folder under `public/images/projects/`
 
 The temporary NRV mark is `src/components/Logo.tsx`.
+# NRV
